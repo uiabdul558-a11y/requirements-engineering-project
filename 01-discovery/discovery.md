@@ -1,10 +1,34 @@
 # Week 1 — Initial Discovery
 ## 1. Facts
+1. A college wants a shared system for students and staff
+2. this system will allow to book shared equipment
+3. At the moment they are managed with emails, spread sheets and informal arrangements
+4. equipment is being double booked
+5. equipment is not being returned when expected
+6. people are unsure if the equipment is available
+7. students don't know who to contact to borrow equipment 
 ## 2. Assumptions
+1. students and staff are the main users of the system
+2. there will be a need to log in to the system
+3. there will be a need to provide a return date and time when booking equipment
+4. staff will need to approve requests and manage bookings
 ## 3. Unknowns
+1. who will be managing bookings
+2. what happens if equipment is returned late
+3. what's the max limit of items that can be booked at once
+4. how long can someone keep the equipment
 ## 4. Stakeholders
+1. students - know when the equipment is available and book easily
+2. staff - spend less time checking everything manually
+3. teachers - to know if needed eqipment is available for a class
+4. maintenance staff - knowing if any equipment is missing or damaged
+5. security staff - make sure nothing is lost or stolen or taken without approval
 ## 5. Goals
+1. Stop double booking
+2. help show availability and make stuff clearer to staff and students
+3. reduce time spent managing bookings manually
 ## 6. Scope
+
 ## 7. Candidate Requirements
 ## 8. Requirement Surgery
 ## 9. Reflection
