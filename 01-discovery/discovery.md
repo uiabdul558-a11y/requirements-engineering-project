@@ -36,6 +36,8 @@ Functional:
 2. the system shall not let users to book equipment that's already booked for a selected time
 3. the system should give the user correct information and details for their specific equipment being booked
 4. the system shall allow the staff to view the schedule of when the equipment is expected to be returned
+
+   
 Non functional:
 1. security: the system shall only allow the users who are authenticated by the college
 2. reliability: the system shall update availability status to insure that there's no equipment being booked twice at the same time
