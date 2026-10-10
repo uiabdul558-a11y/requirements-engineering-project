@@ -28,7 +28,22 @@
 2. help show availability and make stuff clearer to staff and students
 3. reduce time spent managing bookings manually
 ## 6. Scope
-
+1. in scope: managing bookings such as cameras, laptops and special equipment and checking availability and user authentication 
+2. out of scope: buying new equipment, payment for being late (late fee) or for any damages
 ## 7. Candidate Requirements
+Functional:
+1. the system shall allow users to request equipment at specified time and date
+2. the system shall not let users to book equipment that's already booked for a selected time
+3. the system should give the user correct information and details for their specific equipment being booked
+4. the system shall allow the staff to view the schedule of when the equipment is expected to be returned
+Non functional:
+1. security: the system shall only allow the users who are authenticated by the college
+2. reliability: the system shall update availability status to insure that there's no equipment being booked twice at the same time
 ## 8. Requirement Surgery
-## 9. Reflection
+R1: The system should be easy to use:
+1. its weak because the word easy can't be tested and every user could find it different so its undefined
+2. the system shall allow a person who is using it for the first time to complete the booking in under 2 minutes.
+
+R2: The system should be secure: 
+1. weak because the word secure doesn't show a specific threat or concern. 
+2. 2. the system shall require all users to authenticate using the college email and password before viewing and booking equipment. 
