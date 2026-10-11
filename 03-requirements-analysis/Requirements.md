@@ -54,3 +54,41 @@ NFR-01: security
 quality requirement: the system shall make users have to login with their college email and password before they can book anything
 why does it matter? to make sure only students and staff can take equipment and they don't get stolen or lost.
 how could it be checked? open the booking website without logging in and check if it asks you for email and password.
+
+
+## Applying to the project 
+letting students book appointments online through a software system
+
+Who provided the information or need?
+Students and staff
+
+What type of requirement is it? Is anything unclear?
+it is a functional requirement but its too general. it doesn't say before how long from the appointment date this should be done or the exact services  to include
+
+What question would you ask the stakeholder to clarify it?
+How long in advanced should a student book and does it need approval?
+
+How might you know whether the requirement has been satisfied?
+use the system to book an appointment and see if it shows up for the staff
+
+What information do you still need? Who could provide that information?
+will the students need approval?, what happens if a student books and never shows up to the appointment?
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
