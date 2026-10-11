@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram id="dwtPpcmXbrSUfoGGIyYb" name="Page-2">
+    <mxGraphModel dx="1119" dy="1458" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="nuQUZw12THPHbZ5bxdVZ-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="60" width="120" x="153.5" y="73.5" as="geometry" />
+        </mxCell>
+        <mxCell id="nuQUZw12THPHbZ5bxdVZ-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="College equipment booking system" vertex="1">
+          <mxGeometry height="30" width="239" x="94" y="-192" as="geometry" />
+        </mxCell>
+        <mxCell id="nuQUZw12THPHbZ5bxdVZ-2" parent="1" style="ellipse;fillColor=strokeColor;html=1;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="198.5" y="-131" as="geometry" />
+        </mxCell>
+        <mxCell id="nuQUZw12THPHbZ5bxdVZ-5" parent="1" style="shape=singleArrow;direction=south;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="55" width="24" x="201.5" y="-101" as="geometry" />
+        </mxCell>
+        <mxCell id="nuQUZw12THPHbZ5bxdVZ-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" value="" vertex="1">
+          <mxGeometry height="60" width="120" x="153.5" y="-44" as="geometry" />
+        </mxCell>
+        <mxCell id="nuQUZw12THPHbZ5bxdVZ-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="Select equipment" vertex="1">
+          <mxGeometry height="55" width="111" x="157" y="-42" as="geometry" />
+        </mxCell>
+        <mxCell id="nuQUZw12THPHbZ5bxdVZ-8" parent="1" style="shape=singleArrow;direction=south;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="55" width="24" x="201.5" y="17" as="geometry" />
+        </mxCell>
+        <mxCell id="nuQUZw12THPHbZ5bxdVZ-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="Select date" vertex="1">
+          <mxGeometry height="55" width="111" x="157" y="76" as="geometry" />
+        </mxCell>
+        <mxCell id="nuQUZw12THPHbZ5bxdVZ-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="60" width="120" x="153.5" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="nuQUZw12THPHbZ5bxdVZ-12" parent="1" style="shape=singleArrow;direction=south;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="55" width="24" x="201.5" y="133.5" as="geometry" />
+        </mxCell>
+        <mxCell id="nuQUZw12THPHbZ5bxdVZ-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="Check availability" vertex="1">
+          <mxGeometry height="55" width="111" x="157" y="192.5" as="geometry" />
+        </mxCell>
+        <mxCell id="nuQUZw12THPHbZ5bxdVZ-15" parent="1" style="shape=singleArrow;direction=south;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="55" width="24" x="201.5" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="nuQUZw12THPHbZ5bxdVZ-16" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="" vertex="1">
+          <mxGeometry height="80" width="139" x="144" y="305" as="geometry" />
+        </mxCell>
+        <mxCell id="nuQUZw12THPHbZ5bxdVZ-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="is the equipment available?" vertex="1">
+          <mxGeometry height="46" width="98" x="164.5" y="326" as="geometry" />
+        </mxCell>
+        <mxCell id="nuQUZw12THPHbZ5bxdVZ-20" edge="1" parent="1" source="nuQUZw12THPHbZ5bxdVZ-16" style="edgeStyle=elbowEdgeStyle;elbow=vertical;endArrow=classic;html=1;curved=0;rounded=0;endSize=8;startSize=8;fontSize=12;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="93" y="345" />
+            </Array>
+            <mxPoint x="75" y="376" as="sourcePoint" />
+            <mxPoint x="50" y="415" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nuQUZw12THPHbZ5bxdVZ-21" edge="1" parent="1" source="nuQUZw12THPHbZ5bxdVZ-16" style="edgeStyle=elbowEdgeStyle;elbow=vertical;endArrow=classicThin;html=1;curved=0;rounded=0;endSize=8;startSize=8;fontSize=12;endFill=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.2368" as="geometry">
+            <Array as="points">
+              <mxPoint x="332" y="345" />
+              <mxPoint x="408" y="311.5" />
+            </Array>
+            <mxPoint x="285" y="344" as="sourcePoint" />
+            <mxPoint x="365" y="415" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nuQUZw12THPHbZ5bxdVZ-22" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="[available ]" vertex="1">
+          <mxGeometry height="30" width="87" x="280" y="319" as="geometry" />
+        </mxCell>
+        <mxCell id="nuQUZw12THPHbZ5bxdVZ-23" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="[not available]&amp;nbsp;" vertex="1">
+          <mxGeometry height="30" width="111" x="36" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="nuQUZw12THPHbZ5bxdVZ-33" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="60" width="120" x="304" y="532.5" as="geometry" />
+        </mxCell>
+        <mxCell id="nuQUZw12THPHbZ5bxdVZ-34" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="" vertex="1">
+          <mxGeometry height="60" width="120" x="304" y="414.5" as="geometry" />
+        </mxCell>
+        <mxCell id="nuQUZw12THPHbZ5bxdVZ-35" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="enter booking details" vertex="1">
+          <mxGeometry height="55" width="111" x="307.5" y="417" as="geometry" />
+        </mxCell>
+        <mxCell id="nuQUZw12THPHbZ5bxdVZ-36" parent="1" style="shape=singleArrow;direction=south;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="55" width="24" x="352" y="476" as="geometry" />
+        </mxCell>
+        <mxCell id="nuQUZw12THPHbZ5bxdVZ-37" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="submit booking" vertex="1">
+          <mxGeometry height="55" width="111" x="307.5" y="535" as="geometry" />
+        </mxCell>
+        <mxCell id="nuQUZw12THPHbZ5bxdVZ-38" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="60" width="120" x="304" y="649" as="geometry" />
+        </mxCell>
+        <mxCell id="nuQUZw12THPHbZ5bxdVZ-39" parent="1" style="shape=singleArrow;direction=south;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="55" width="24" x="352" y="592.5" as="geometry" />
+        </mxCell>
+        <mxCell id="nuQUZw12THPHbZ5bxdVZ-40" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="booking recorded&amp;nbsp;" vertex="1">
+          <mxGeometry height="55" width="111" x="307.5" y="651.5" as="geometry" />
+        </mxCell>
+        <mxCell id="nuQUZw12THPHbZ5bxdVZ-41" parent="1" style="shape=singleArrow;direction=south;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="55" width="24" x="352" y="709" as="geometry" />
+        </mxCell>
+        <mxCell id="nuQUZw12THPHbZ5bxdVZ-42" parent="1" style="ellipse;fillColor=strokeColor;html=1;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="348" y="765" as="geometry" />
+        </mxCell>
+        <mxCell id="nuQUZw12THPHbZ5bxdVZ-43" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="UNKNOWN" vertex="1">
+          <mxGeometry height="159.5" width="168" x="-26" y="414.5" as="geometry" />
+        </mxCell>
+        <mxCell id="nuQUZw12THPHbZ5bxdVZ-44" parent="nuQUZw12THPHbZ5bxdVZ-43" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="What should happen when the requested equipment is unavailable?" vertex="1">
+          <mxGeometry height="127" width="143.5" x="12.25" y="25.5" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
