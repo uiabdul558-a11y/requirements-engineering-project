@@ -1,0 +1,11 @@
+## requirement 1: the system shall allow an approved user to see if requirement is available on a specific date
+goal: to check if an item is free
+use case name: view equipment availability 
+actor: technician and students or lecturers 
+clarification question: what users are allowed to view the availability?
+
+## requirement 2: the system shall let a technician change an item status to returned when someone brings it back
+goal: to keep track of returned items
+use case name: record equipment returns
+actor: equipment technician
+clarification question: can any user return an item and approve it or should the technician do it?
