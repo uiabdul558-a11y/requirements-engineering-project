@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="1wfCaBnKwDH4NOFiNldI">
+    <mxGraphModel dx="1447" dy="878" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="-eXXQP-OA4u1yZz3gii1-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="240" width="460" x="70" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="-eXXQP-OA4u1yZz3gii1-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="college equipment booking system" vertex="1">
+          <mxGeometry height="30" width="260" x="70" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="-eXXQP-OA4u1yZz3gii1-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="system" vertex="1">
+          <mxGeometry height="30" width="60" x="270" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="-eXXQP-OA4u1yZz3gii1-4" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Student" vertex="1">
+          <mxGeometry height="60" width="30" x="10" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="-eXXQP-OA4u1yZz3gii1-5" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="technician" vertex="1">
+          <mxGeometry height="60" width="30" x="10" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="-eXXQP-OA4u1yZz3gii1-6" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="" vertex="1">
+          <mxGeometry height="50" width="145" x="100" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="-eXXQP-OA4u1yZz3gii1-7" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="" vertex="1">
+          <mxGeometry height="50" width="145" x="100" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="-eXXQP-OA4u1yZz3gii1-8" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="" vertex="1">
+          <mxGeometry height="50" width="145" x="100" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="-eXXQP-OA4u1yZz3gii1-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="view equipment availability" vertex="1">
+          <mxGeometry height="30" width="137.5" x="103.75" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="-eXXQP-OA4u1yZz3gii1-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="create booking" vertex="1">
+          <mxGeometry height="30" width="137.5" x="103.75" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="-eXXQP-OA4u1yZz3gii1-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="record equipment return" vertex="1">
+          <mxGeometry height="30" width="137.5" x="103.75" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="-eXXQP-OA4u1yZz3gii1-15" edge="1" parent="1" source="-eXXQP-OA4u1yZz3gii1-4" style="endArrow=none;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;" target="-eXXQP-OA4u1yZz3gii1-9" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="150" y="450" as="sourcePoint" />
+            <mxPoint x="200" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-eXXQP-OA4u1yZz3gii1-16" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="-eXXQP-OA4u1yZz3gii1-10" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="40" y="360" as="sourcePoint" />
+            <mxPoint x="200" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-eXXQP-OA4u1yZz3gii1-17" edge="1" parent="1" source="-eXXQP-OA4u1yZz3gii1-5" style="endArrow=none;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="-eXXQP-OA4u1yZz3gii1-9" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="150" y="450" as="sourcePoint" />
+            <mxPoint x="200" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-eXXQP-OA4u1yZz3gii1-18" edge="1" parent="1" source="-eXXQP-OA4u1yZz3gii1-5" style="endArrow=none;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="-eXXQP-OA4u1yZz3gii1-11" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="150" y="450" as="sourcePoint" />
+            <mxPoint x="200" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
