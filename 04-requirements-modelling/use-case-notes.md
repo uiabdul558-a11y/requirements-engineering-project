@@ -9,3 +9,8 @@ goal: to keep track of returned items
 use case name: record equipment returns
 actor: equipment technician
 clarification question: can any user return an item and approve it or should the technician do it?
+
+
+##reflection
+One thing the diagram helped me understand: clearly shows what students and technicians are allowed to do
+One requirement question or uncertainty the diagram revealed: should there be someone to manage the system settings regularly?
