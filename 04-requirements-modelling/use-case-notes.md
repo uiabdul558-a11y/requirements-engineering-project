@@ -11,6 +11,14 @@ actor: equipment technician
 clarification question: can any user return an item and approve it or should the technician do it?
 
 
-##reflection
+## reflection
 One thing the diagram helped me understand: clearly shows what students and technicians are allowed to do
 One requirement question or uncertainty the diagram revealed: should there be someone to manage the system settings regularly?
+
+
+## part 8
+requirement: the system shall allow a student to book a support appointment 
+goal: book a specific time with a support staff
+use case name: book appointment 
+actor: student and support staff
+clarification question: can a staff member book instead of the student or does it have to be the student themselves
