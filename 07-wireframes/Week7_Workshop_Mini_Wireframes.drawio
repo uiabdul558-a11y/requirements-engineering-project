@@ -1,0 +1,93 @@
+<mxfile host="app.diagrams.net" pages="2">
+  <diagram name="Page-1" id="nxOezHdrhJ_yPFTdsm63">
+    <mxGraphModel dx="663" dy="976" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="OrRFoDjmK-pUTsjLV9aj-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="330" width="590" x="110" y="385" as="geometry" />
+        </mxCell>
+        <mxCell id="OrRFoDjmK-pUTsjLV9aj-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="60" width="590" x="110" y="385" as="geometry" />
+        </mxCell>
+        <mxCell id="OrRFoDjmK-pUTsjLV9aj-12" parent="1" style="text;align=center;fontStyle=1;verticalAlign=middle;spacingLeft=3;spacingRight=3;strokeColor=none;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;" value="&lt;div&gt;Workshop registration&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="230" x="73" y="385" as="geometry" />
+        </mxCell>
+        <mxCell id="OrRFoDjmK-pUTsjLV9aj-13" parent="1" style="text;align=center;fontStyle=1;verticalAlign=middle;spacingLeft=3;spacingRight=3;strokeColor=none;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;" value="SCREEN 1 / 2" vertex="1">
+          <mxGeometry height="60" width="120" x="580" y="385" as="geometry" />
+        </mxCell>
+        <mxCell id="OrRFoDjmK-pUTsjLV9aj-14" parent="1" style="text;align=center;fontStyle=1;verticalAlign=middle;spacingLeft=3;spacingRight=3;strokeColor=none;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=17;" value="Browse workshops&amp;nbsp;" vertex="1">
+          <mxGeometry height="50" width="150" x="128" y="445" as="geometry" />
+        </mxCell>
+        <mxCell id="OrRFoDjmK-pUTsjLV9aj-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="145" width="132" x="128" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="OrRFoDjmK-pUTsjLV9aj-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="W101 study skills" vertex="1">
+          <mxGeometry height="30" width="132" x="128" y="527" as="geometry" />
+        </mxCell>
+        <mxCell id="OrRFoDjmK-pUTsjLV9aj-20" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=default;" value="" vertex="1">
+          <mxGeometry height="30" width="100" x="138" y="615" as="geometry" />
+        </mxCell>
+        <mxCell id="OrRFoDjmK-pUTsjLV9aj-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Register" vertex="1">
+          <mxGeometry height="30" width="60" x="158" y="615" as="geometry" />
+        </mxCell>
+        <mxCell id="OrRFoDjmK-pUTsjLV9aj-22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="145" width="132" x="339" y="522" as="geometry" />
+        </mxCell>
+        <mxCell id="OrRFoDjmK-pUTsjLV9aj-23" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="W102 digital skills" vertex="1">
+          <mxGeometry height="30" width="132" x="339" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="OrRFoDjmK-pUTsjLV9aj-26" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=default;" value="" vertex="1">
+          <mxGeometry height="30" width="100" x="349" y="617" as="geometry" />
+        </mxCell>
+        <mxCell id="OrRFoDjmK-pUTsjLV9aj-27" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Register" vertex="1">
+          <mxGeometry height="30" width="60" x="369" y="617" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Page 2" id="NOiIxLW5uH2Tx4sAuuwl">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="Fko_E5Gzhp29Hl3shA98-0" />
+        <mxCell id="Fko_E5Gzhp29Hl3shA98-1" parent="Fko_E5Gzhp29Hl3shA98-0" />
+        <mxCell id="Fko_E5Gzhp29Hl3shA98-2" parent="Fko_E5Gzhp29Hl3shA98-1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="330" width="590" x="110" y="385" as="geometry" />
+        </mxCell>
+        <mxCell id="Fko_E5Gzhp29Hl3shA98-3" parent="Fko_E5Gzhp29Hl3shA98-1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="60" width="590" x="110" y="385" as="geometry" />
+        </mxCell>
+        <mxCell id="Fko_E5Gzhp29Hl3shA98-4" parent="Fko_E5Gzhp29Hl3shA98-1" style="text;align=center;fontStyle=1;verticalAlign=middle;spacingLeft=3;spacingRight=3;strokeColor=none;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;" value="&lt;div&gt;Workshop registration&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="230" x="73" y="385" as="geometry" />
+        </mxCell>
+        <mxCell id="Fko_E5Gzhp29Hl3shA98-5" parent="Fko_E5Gzhp29Hl3shA98-1" style="text;align=center;fontStyle=1;verticalAlign=middle;spacingLeft=3;spacingRight=3;strokeColor=none;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;" value="SCREEN 2 / 2" vertex="1">
+          <mxGeometry height="60" width="120" x="580" y="385" as="geometry" />
+        </mxCell>
+        <mxCell id="Fko_E5Gzhp29Hl3shA98-6" parent="Fko_E5Gzhp29Hl3shA98-1" style="text;align=center;fontStyle=1;verticalAlign=middle;spacingLeft=3;spacingRight=3;strokeColor=none;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=17;" value="Register for workshop" vertex="1">
+          <mxGeometry height="50" width="150" x="139" y="445" as="geometry" />
+        </mxCell>
+        <mxCell id="Fko_E5Gzhp29Hl3shA98-7" parent="Fko_E5Gzhp29Hl3shA98-1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="30" width="175" x="128" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="Fko_E5Gzhp29Hl3shA98-8" parent="Fko_E5Gzhp29Hl3shA98-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Student ID: &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;&amp;nbsp;" vertex="1">
+          <mxGeometry height="30" width="122" x="128" y="526" as="geometry" />
+        </mxCell>
+        <mxCell id="Fko_E5Gzhp29Hl3shA98-9" parent="Fko_E5Gzhp29Hl3shA98-1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=12;fontColor=default;fillColor=default;" value="" vertex="1">
+          <mxGeometry height="30" width="122" x="344" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="Fko_E5Gzhp29Hl3shA98-10" parent="Fko_E5Gzhp29Hl3shA98-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Submit registration" vertex="1">
+          <mxGeometry height="30" width="141" x="334.5" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="Fko_E5Gzhp29Hl3shA98-11" parent="Fko_E5Gzhp29Hl3shA98-1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="50" width="429" x="190.5" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="Fko_E5Gzhp29Hl3shA98-12" parent="Fko_E5Gzhp29Hl3shA98-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="OPEN QUESTION: What should happen after the submission?" vertex="1">
+          <mxGeometry height="30" width="407.5" x="202.5" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="Kw0VyVqjlSiF13cpg6h_-0" parent="Fko_E5Gzhp29Hl3shA98-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Selected workshop: W101 – Study Skills" vertex="1">
+          <mxGeometry height="30" width="239" x="117" y="480" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
